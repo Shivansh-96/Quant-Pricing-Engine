@@ -1,0 +1,15 @@
+test_cf (test_models.PricingTests.test_cf) ... ok
+test_constant_variance_limit (test_models.PricingTests.test_constant_variance_limit) ... ok
+test_edges (test_models.PricingTests.test_edges) ... ok
+test_fourier (test_models.PricingTests.test_fourier) ... ok
+test_gbm_mc (test_models.PricingTests.test_gbm_mc) ... ok
+test_greeks (test_models.PricingTests.test_greeks) ... ok
+test_heston_mc (test_models.PricingTests.test_heston_mc) ... ok
+test_iv (test_models.PricingTests.test_iv) ... ok
+test_parity_bounds (test_models.PricingTests.test_parity_bounds) ... ok
+test_reference (test_models.PricingTests.test_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.744s
+
+OK

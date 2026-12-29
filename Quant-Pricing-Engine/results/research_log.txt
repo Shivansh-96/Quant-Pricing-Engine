@@ -1,0 +1,19 @@
+ model                   method    price  stderr  seconds  reference  abs_error
+   GBM Black-Scholes analytical 8.827321 0.00000 0.000380   8.827321   0.000000
+   GBM              Monte Carlo 8.841368 0.03317 0.001371   8.827321   0.014047
+Heston        Fourier inversion 8.599588     NaN 0.002158   8.599588   0.000000
+Heston              Monte Carlo 8.626866 0.02342 0.812164   8.599588   0.027278
+
+GBM convergence
+  paths  mean_price     rmse  mean_stderr  coverage  median_seconds
+  2000    8.772932 0.218480     0.232609  0.916667        0.000081
+ 10000    8.843637 0.088555     0.104162  0.916667        0.000158
+ 50000    8.809711 0.042453     0.046496  1.000000        0.000688
+200000    8.825068 0.018735     0.023309  1.000000        0.004479
+
+Heston convergence
+  steps  mean_price  mean_error  mean_stderr     rmse  median_seconds
+    12    8.586480   -0.013108     0.038030 0.023437        0.014915
+    52    8.580834   -0.018755     0.036914 0.035647        0.064128
+   126    8.606929    0.007341     0.037088 0.015169        0.145652
+   252    8.595252   -0.004336     0.037019 0.047094        0.297360
