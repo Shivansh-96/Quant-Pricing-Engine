@@ -115,7 +115,7 @@ def heston_terminal(m,p,t,paths=100_000,steps=252,seed=42):
     if not isinstance(steps,(int,np.integer)) or steps<1 or t<0 or not np.isfinite(t):
         raise ValueError("Invalid time grid")
     rng=np.random.default_rng(seed)
-    x=np.full(paths,log(m.spot)); v=np.full(paths,p.v0)
+    x=np.full(paths,log(m.spot)); v=np.full(paths,p.v0,dtype=float)
     dt=t/steps
     for _ in range(steps):
         z=rng.standard_normal(paths//2)

@@ -51,6 +51,11 @@ class PricingTests(unittest.TestCase):
     def test_constant_variance_limit(self):
         p=Heston(xi=.0005)
         self.assertAlmostEqual(heston_fourier(self.m,p,100,1),black_scholes(self.m,100,1,.2),places=3)
+    def test_integer_initial_variance(self):
+        a=heston_terminal(self.m,Heston(v0=1),1,paths=64,steps=5)
+        b=heston_terminal(self.m,Heston(v0=1.),1,paths=64,steps=5)
+        np.testing.assert_array_equal(a,b)
+
     def test_heston_mc(self):
         p=Heston()
         e=heston_mc(self.m,p,100,1,paths=80_000,steps=252)
